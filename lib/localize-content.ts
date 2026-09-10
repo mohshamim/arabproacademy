@@ -52,11 +52,11 @@ export function localizedInterestOptions(
   return [
     ...content.pricing.map((p) => ({
       value: p.name,
-      label: `${p.name} (${p.price} ${locale === "ar" ? "ريال" : "SAR"})`,
+      label: p.name,
     })),
     ...content.online.map((l) => ({
       value: l.name,
-      label: `${t.contact.onlinePrefix} ${l.name} (${l.monthlyPrice} ${t.contact.perMonthShort})`,
+      label: `${t.contact.onlinePrefix} ${l.name}`,
     })),
     { value: "question", label: t.contact.question },
   ]

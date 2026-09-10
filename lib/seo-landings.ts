@@ -129,7 +129,7 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
         },
         {
           title: "Three months to conversation",
-          body: "The 1,899 SAR package is the full crash path and saves 798 SAR versus paying monthly.",
+          body: "The 3-month package is the full crash path. Enquire on WhatsApp for current fees versus paying monthly.",
         },
         {
           title: "In-person intensity in Riyadh",
@@ -150,7 +150,7 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
         },
         {
           q: "Is the monthly plan a crash course too?",
-          a: "Monthly is 899 SAR if you want to try one month. Fluency still needs the full 3-month crash path — that is why the package is cheaper overall.",
+          a: "Monthly is a one-month try-out. Fluency still needs the full 3-month crash path — enquire on WhatsApp and we will share both fees.",
         },
         {
           q: "What if I miss a week?",
@@ -160,7 +160,7 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
       waMessage:
         "Hi, I want the Arabic crash course in Riyadh (3-month intensive). Please share the next start date.",
       cta: "Reserve the crash course on WhatsApp",
-      secondary: "Compare monthly vs 3-month pricing",
+      secondary: "Compare monthly vs 3-month packages",
     },
     ar: {
       eyebrow: "3 أيام أسبوعياً · مكثّف 3 أشهر",
@@ -174,7 +174,7 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
         },
         {
           title: "ثلاثة أشهر للمحادثة",
-          body: "باقة 1,899 ريالاً هي المسار المكثّف الكامل وتوفّر 798 ريالاً مقابل الدفع الشهري.",
+          body: "باقة 3 أشهر هي المسار المكثّف الكامل. استفسر عبر واتساب عن الرسوم الحالية مقابل الدفع الشهري.",
         },
         {
           title: "كثافة حضورية في الرياض",
@@ -195,7 +195,7 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
         },
         {
           q: "هل الشهري مكثّف أيضاً؟",
-          a: "الشهري 899 ريالاً لتجربة شهر. الطلاقة تحتاج مسار 3 أشهر — لذلك الباقة أوفر إجمالاً.",
+          a: "الشهري لتجربة شهر. الطلاقة تحتاج مسار 3 أشهر — استفسر عبر واتساب وسنرسل رسوم الخيارين.",
         },
         {
           q: "ماذا لو غبت أسبوعاً؟",
@@ -205,7 +205,7 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
       waMessage:
         "مرحباً، أرغب بالدورة المكثفة في الرياض (3 أشهر). أرسلوا تاريخ البداية القادم.",
       cta: "احجز المكثّف عبر واتساب",
-      secondary: "قارن السعر الشهري وباقة 3 أشهر",
+      secondary: "قارن الباقة الشهرية وباقة 3 أشهر",
     },
   },
   "learn-arabic-fast": {
@@ -401,7 +401,7 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
       points: [
         {
           title: "Live, not a pre-recorded dump",
-          body: "Two online tracks (Beginner 650 SAR/month, Intermediate 799 SAR/month) plus the full 3-month spoken path if you want Riyadh intensity from home.",
+          body: "Two live online tracks (Beginner and Intermediate) plus the full 3-month spoken path if you want Riyadh intensity from home. Enquire for current fees.",
         },
         {
           title: "Gulf time zones, English support",
@@ -446,7 +446,7 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
       points: [
         {
           title: "مباشر لا تسجيلات مكدّسة",
-          body: "مساران أونلاين (مبتدئ 650 ريالاً/شهر، متوسط 799) إضافة لمسار 3 أشهر إن أردت كثافة الرياض من البيت.",
+          body: "مساران أونلاين (مبتدئ ومتوسط) إضافة لمسار 3 أشهر إن أردت كثافة الرياض من البيت. استفسر عن الرسوم الحالية.",
         },
         {
           title: "توقيت الخليج ودعم بالإنجليزية",

@@ -102,28 +102,18 @@ export function OnlineLevelsSection({
                     ))}
                   </ul>
 
-                  <div className="mb-6 space-y-1 border-t border-gray-100 pt-5">
-                    <p className="font-display text-2xl font-black text-navy">
-                      {track.monthlyPrice} {locale === "ar" ? "ريال" : "SAR"}{" "}
-                      <span className="text-sm font-medium text-gray-500">
-                        {t.online.perMonth}
-                      </span>
-                    </p>
-                    <p className="text-sm font-semibold text-teal">
-                      {track.fullPrice} {locale === "ar" ? "ريال" : "SAR"}{" "}
-                      <span className="font-normal text-gray-500">
-                        {t.online.fullCourse}
-                      </span>
-                    </p>
-                  </div>
-
                   <Button asChild size="lg" className="w-full">
                     <a
-                      href={whatsappEnrollUrl(track.message, contact.whatsapp)}
+                      href={whatsappEnrollUrl(
+                        locale === "ar"
+                          ? `مرحباً، أرغب بالاستفسار عن ${track.name} الأونلاين. أرسلوا الرسوم ومواعيد البداية.`
+                          : `Hi, I want to enquire about Online ${track.name}. Please share fees and start dates.`,
+                        contact.whatsapp,
+                      )}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      {t.online.enroll}
+                      {t.online.enquire}
                       <ArrowUpRight size={18} />
                     </a>
                   </Button>

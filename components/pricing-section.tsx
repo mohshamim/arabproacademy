@@ -2,6 +2,7 @@ import { ArrowUpRight, Check, Star } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
 import { PRICING, WHATSAPP_NUMBER, whatsappEnrollUrl } from "@/lib/content"
+import { PRICING_AR } from "@/lib/content-ar"
 import { getCopy } from "@/lib/copy"
 import type { Locale } from "@/lib/locale"
 import { cn } from "@/lib/utils"
@@ -36,7 +37,12 @@ export function PricingSection({
         </div>
 
         <div className="mx-auto grid max-w-4xl items-center gap-8 md:grid-cols-2">
-          {plans.map((plan) => (
+          {plans.map((plan, i) => {
+            const fallback = (locale === "ar" ? PRICING_AR[i] : PRICING[i]) as
+              | { desc?: string }
+              | undefined
+            const desc = fallback?.desc ?? plan.desc
+            return (
             <div
               key={plan.name}
               className={cn(
@@ -67,29 +73,8 @@ export function PricingSection({
                     plan.popular ? "text-gray-400" : "text-gray-500"
                   )}
                 >
-                  {plan.desc}
+                  {desc}
                 </p>
-              </div>
-
-              <div className="mb-6 border-b border-gray-200/30 pb-6">
-                <div className="flex items-baseline gap-2">
-                  <span
-                    className={cn(
-                      "font-display text-4xl font-black sm:text-5xl",
-                      plan.popular ? "text-gold-gradient" : "text-navy"
-                    )}
-                  >
-                    {plan.price}
-                  </span>
-                  <span
-                    className={cn(
-                      "text-sm",
-                      plan.popular ? "text-gray-400" : "text-gray-500"
-                    )}
-                  >
-                    {plan.period}
-                  </span>
-                </div>
                 {plan.popular && (
                   <p className="mt-2 flex items-center gap-1 text-xs font-semibold text-teal">
                     {t.pricing.save}
@@ -131,16 +116,22 @@ export function PricingSection({
                 className="w-full"
               >
                 <a
-                  href={whatsappEnrollUrl(plan.message, whatsappNumber)}
+                  href={whatsappEnrollUrl(
+                    locale === "ar"
+                      ? `مرحباً، أرغب بالاستفسار عن ${plan.name}. أرسلوا الرسوم والدفعة القادمة.`
+                      : `Hi, I want to enquire about ${plan.name}. Please share fees and the next batch.`,
+                    whatsappNumber,
+                  )}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  {plan.cta}
+                  {t.pricing.enquire}
                   <ArrowUpRight size={18} />
                 </a>
               </Button>
             </div>
-          ))}
+          )
+          })}
         </div>
 
         <p className="mt-10 text-center text-sm text-gray-400">

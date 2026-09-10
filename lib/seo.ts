@@ -334,16 +334,12 @@ export function courseJsonLd() {
       {
         "@type": "Offer",
         name: "3-Month Spoken Arabic Crash Course",
-        price: "1899",
-        priceCurrency: "SAR",
         availability: "https://schema.org/InStock",
         url: `${SITE_URL}/arabic-crash-course-riyadh`,
       },
       {
         "@type": "Offer",
         name: "Monthly Spoken Arabic Package",
-        price: "899",
-        priceCurrency: "SAR",
         availability: "https://schema.org/InStock",
         url: `${SITE_URL}/#pricing`,
       },

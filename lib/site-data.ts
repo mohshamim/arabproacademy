@@ -101,7 +101,11 @@ export async function getPublicContent() {
       ])
 
       if (dbFaqs.length) {
-        faqs = dbFaqs.map((f) => ({ q: f.question, a: f.answer }))
+        const staticByQ = new Map(FAQS.map((f) => [f.q.toLowerCase(), f.a]))
+        faqs = dbFaqs.map((f) => ({
+          q: f.question,
+          a: staticByQ.get(f.question.toLowerCase()) ?? f.answer,
+        }))
         const have = new Set(faqs.map((f) => f.q.toLowerCase()))
         for (const f of FAQS) {
           if (!have.has(f.q.toLowerCase())) {

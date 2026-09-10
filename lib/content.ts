@@ -14,7 +14,7 @@ export const NAV_LINKS = [
   { label: "About", href: "#why" },
   { label: "Courses", href: "#courses" },
   { label: "Online", href: "#online" },
-  { label: "Pricing", href: "#pricing" },
+  { label: "Packages", href: "#pricing" },
   { label: "Placement", href: "/placement" },
   { label: "FAQ", href: "#faq" },
   { label: "Contact", href: "#contact" },
@@ -33,7 +33,7 @@ export const ONLINE_LEVELS = [
       "100% online classes",
     ],
     message:
-      "I want to enroll in the Online Beginner Course (Level 1) — 650 SAR/month or 1,299 SAR full course",
+      "Hi, I want to enquire about the Online Beginner Course (Level 1). Please share fees and start dates.",
   },
   {
     level: "LEVEL 2",
@@ -47,7 +47,7 @@ export const ONLINE_LEVELS = [
       "100% online classes",
     ],
     message:
-      "I want to enroll in the Online Intermediate Course (Level 2) — 799 SAR/month or 1,599 SAR full course",
+      "Hi, I want to enquire about the Online Intermediate Course (Level 2). Please share fees and start dates.",
   },
 ] as const
 
@@ -161,15 +161,15 @@ export const PRICING = [
       "Class recordings access",
       "WhatsApp support group",
     ],
-    cta: "Start Monthly",
-    message: "I want to enroll in the Monthly Package (899 SAR)",
+    cta: "Enquire",
+    message: "Hi, I want to enquire about the Monthly Package. Please share fees and the next batch.",
     popular: false,
   },
   {
     name: "3-Month Package",
     price: "1,899",
     period: "SAR / 3 months",
-    desc: "Complete fluency journey — save 798 SAR",
+    desc: "Complete fluency journey — best value",
     features: [
       "3 classes per week",
       "Full 3-month structured program",
@@ -181,8 +181,8 @@ export const PRICING = [
       "Guaranteed fluency or free extension",
       "Priority doubt-solving sessions",
     ],
-    cta: "Enroll in 3-Month",
-    message: "I want to enroll in the 3-Month Package (1,899 SAR)",
+    cta: "Enquire",
+    message: "Hi, I want to enquire about the 3-Month Package. Please share fees and the next start date.",
     popular: true,
   },
 ] as const
@@ -286,7 +286,7 @@ export const FAQS = [
   },
   {
     q: "Why is the 3-month package better value?",
-    a: "The monthly package is 899 SAR/month, so 3 months separately costs 2,697 SAR. The 3-month package is 1,899 SAR — saving you 798 SAR. Plus, fluency requires the full 3-month journey, so you get better results and a lower price.",
+    a: "Fluency needs the full 3-month path. Paying month by month costs more over the same period. Enquire on WhatsApp and we will share current fees for both options.",
   },
   {
     q: "Is this course for non-native speakers and Indian expats?",
