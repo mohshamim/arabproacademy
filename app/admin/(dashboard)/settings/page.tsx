@@ -34,7 +34,7 @@ export default async function SettingsPage() {
           <input name="students" defaultValue={stats.students} placeholder="80+" className={adminInputClass} />
           <input name="successRate" defaultValue={stats.successRate} placeholder="98%" className={adminInputClass} />
           <input name="duration" defaultValue={stats.duration} placeholder="3 Months" className={adminInputClass} />
-          <input name="locationLabel" defaultValue={stats.locationLabel} placeholder="Riyadh" className={adminInputClass} />
+          <input name="locationLabel" defaultValue={stats.locationLabel} placeholder="In person" className={adminInputClass} />
         </div>
         <button type="submit" className="cursor-pointer rounded-xl bg-[#0d1b2a] px-4 py-2 text-sm font-semibold text-white">
           Save settings

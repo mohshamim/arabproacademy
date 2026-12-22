@@ -33,7 +33,7 @@ export default async function TermsPage() {
       {locale === "ar" ? (
         <>
           <p className="mt-4 text-sm leading-relaxed text-gray-600">
-            رسوم الدورة ومواعيد الدفعات ونوع الحصص (حضوري في الرياض أو أونلاين
+            رسوم الدورة ومواعيد الدفعات ونوع الحصص (حضوري أو أونلاين
             مباشر) تُؤكد عبر واتساب أو الهاتف قبل الدفع. ضمان الطلاقة في باقة 3
             أشهر يعني تمديداً مجانياً للحصص إذا أكملت البرنامج مع حضور منتظم ولم
             تستطع إدارة محادثات يومية بالعربية المحكية. الحصص الفائتة تُغطى
@@ -47,7 +47,7 @@ export default async function TermsPage() {
       ) : (
         <>
           <p className="mt-4 text-sm leading-relaxed text-gray-600">
-            Course fees, batch dates, and class format (in-person in Riyadh or live
+            Course fees, batch dates, and class format (in person or live
             online) are confirmed on WhatsApp or by phone before payment. The
             fluency guarantee on the 3-month package means a free extension of
             classes if, after completing the full program with regular attendance,

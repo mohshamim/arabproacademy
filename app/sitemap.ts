@@ -3,11 +3,11 @@ import { SITE_URL } from "@/lib/seo"
 
 const pages = [
   "/",
-  "/spoken-arabic-riyadh",
-  "/arabic-crash-course-riyadh",
+  "/spoken-arabic",
+  "/arabic-crash-course",
   "/learn-arabic-fast",
-  "/arabic-for-expats-riyadh",
-  "/online-arabic-saudi-gcc",
+  "/arabic-for-expats",
+  "/online-arabic",
   "/placement",
   "/privacy",
   "/terms",
@@ -33,10 +33,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
               : 0.85,
       alternates: {
         languages: {
-          en: en,
-          "en-SA": en,
-          "en-IN": en,
-          ar: ar,
+          en,
+          ar,
         },
       },
     }

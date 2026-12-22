@@ -47,13 +47,29 @@ function asStringArray(value: unknown, fallback: readonly string[]): string[] {
   return [...fallback]
 }
 
+const legacyFaqQuestions = new Map([
+  ["Is this course for non-native speakers and Indian expats?", "Is this course for non-native speakers?"],
+  ["Can I join online from the UAE, Qatar, Kuwait, or India?", "Are live online classes available?"],
+  ["Can I join a crash course online from Jeddah or Dammam?", "Can I take the crash course online?"],
+])
+
+const legacyTestimonialRoles = new Map([
+  ["Project Manager, Riyadh", "Project Manager"],
+  ["Business Owner, Jeddah", "Business Owner"],
+])
+
+const legacyTestimonialQuotes = new Map([
+  ["As a nurse in Riyadh, speaking Arabic changed everything. Patients trust me instantly now. The teachers are patient and the small batches gave me real speaking time.", "As a nurse, speaking Arabic changed everything. Patients trust me instantly now. The teachers are patient and the small batches gave me real speaking time."],
+  ["Moving to Saudi was daunting until I joined Arab Pro Academy. Within weeks I was handling daily life in Arabic — markets, taxis, schools. Highly recommend to every expat.", "Moving was daunting until I joined Arab Pro Academy. Within weeks I was handling daily life in Arabic — markets, taxis, schools. Highly recommend to every expat."],
+])
+
 export async function getPublicContent() {
   const contact = await getContactSettings()
   const statsSettings = await getStatsSettings()
 
   const stats = [
     { value: statsSettings.duration, label: "To Fluency" },
-    { value: statsSettings.locationLabel, label: "Based in KSA" },
+    { value: statsSettings.locationLabel, label: "Class Format" },
   ]
 
   let faqs: PublicFaq[] = FAQS.map((f) => ({ q: f.q, a: f.a }))
@@ -102,10 +118,10 @@ export async function getPublicContent() {
 
       if (dbFaqs.length) {
         const staticByQ = new Map(FAQS.map((f) => [f.q.toLowerCase(), f.a]))
-        faqs = dbFaqs.map((f) => ({
-          q: f.question,
-          a: staticByQ.get(f.question.toLowerCase()) ?? f.answer,
-        }))
+        faqs = dbFaqs.map((f) => {
+          const q = legacyFaqQuestions.get(f.question) ?? f.question
+          return { q, a: staticByQ.get(q.toLowerCase()) ?? f.answer }
+        })
         const have = new Set(faqs.map((f) => f.q.toLowerCase()))
         for (const f of FAQS) {
           if (!have.has(f.q.toLowerCase())) {
@@ -116,9 +132,9 @@ export async function getPublicContent() {
       if (dbTestimonials.length) {
         testimonials = dbTestimonials.map((t) => ({
           name: t.name,
-          role: t.role,
+          role: legacyTestimonialRoles.get(t.role) ?? t.role,
           initial: t.initial,
-          text: t.text,
+          text: legacyTestimonialQuotes.get(t.text) ?? t.text,
         }))
       }
       if (dbPricing.length) {
@@ -150,7 +166,7 @@ export async function getPublicContent() {
   }
 
   const whatsappUrl = whatsappCampaignUrl(
-    "Hi, I want to enroll in spoken Arabic in Riyadh.",
+    "Hi, I want to enroll in spoken Arabic.",
     "homepage",
     contact.whatsapp,
   )

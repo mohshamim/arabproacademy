@@ -1,11 +1,11 @@
 import type { Locale } from "@/lib/locale"
 
 export const LANDING_SLUGS = [
-  "spoken-arabic-riyadh",
-  "arabic-crash-course-riyadh",
+  "spoken-arabic",
+  "arabic-crash-course",
   "learn-arabic-fast",
-  "arabic-for-expats-riyadh",
-  "online-arabic-saudi-gcc",
+  "arabic-for-expats",
+  "online-arabic",
 ] as const
 
 export type LandingSlug = (typeof LANDING_SLUGS)[number]
@@ -25,102 +25,102 @@ export type LandingCopy = {
 }
 
 export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
-  "spoken-arabic-riyadh": {
+  "spoken-arabic": {
     en: {
-      eyebrow: "In-person in Riyadh · Live online across Saudi",
+      eyebrow: "In-person classes · Live online",
       h1: "Spoken Arabic classes",
-      h1Gold: "in Riyadh",
-      lead: "Conversational Arabic for Indian, Filipino, and Pakistani expats who need to speak at work, in taxis, and at the supermarket — not pass a grammar exam. Small batches at our Riyadh centre, or the same teachers live online.",
+      h1Gold: "for everyday life",
+      lead: "Conversational Arabic for expats who need to speak at work, in taxis, and at the supermarket. Join a small group in person or learn live online with the same teachers.",
       points: [
         {
           title: "Spoken first, not MSA textbooks",
-          body: "You practise Gulf everyday Arabic: greetings, prices, directions, clinic visits, and office small talk.",
+          body: "You practise everyday Arabic for greetings, prices, directions, clinic visits, and office small talk.",
         },
         {
           title: "Built for non-native speakers",
-          body: "Classes are English-friendly. Most students start from zero after moving to Saudi Arabia.",
+          body: "Classes include support in English. Most students start from zero.",
         },
         {
-          title: "Riyadh batches + live online",
-          body: "Join in person if you live in Riyadh, or the same 3-month path from Jeddah, Dammam, or abroad.",
+          title: "In-person and live online classes",
+          body: "Follow the same three-month course in person or live online.",
         },
       ],
       whoTitle: "This course fits you if",
       who: [
-        "You live in Riyadh and need Arabic for daily life this quarter",
-        "You are Indian, Filipino, Pakistani, or another non-Arab expat",
+        "You need Arabic for daily life",
+        "You are an expat learning Arabic as an additional language",
         "You want conversation, not university-style fus'ha",
         "You can attend 3 days a week, in person or live online",
       ],
       faqs: [
         {
           q: "Is this spoken Arabic or Modern Standard Arabic?",
-          a: "Spoken first. We teach the conversational Arabic used in Riyadh and the Gulf. You will understand signs and formal phrases, but the goal is talking.",
+          a: "We focus on speaking and listening for everyday conversations. You will also learn to recognize common signs and formal phrases.",
         },
         {
           q: "Where are in-person classes?",
-          a: "At Arab Pro Academy in Riyadh. Message us on WhatsApp for the next batch time and the classroom location.",
+          a: "At Arab Pro Academy. Message us on WhatsApp for the next batch time and classroom details.",
         },
         {
           q: "Can complete beginners join?",
-          a: "Yes. Most Riyadh students start from zero. We place you with a 2-minute quiz or a short WhatsApp voice chat.",
+          a: "Yes. Most students start from zero. We place you with a 2-minute quiz or a short WhatsApp voice chat.",
         },
       ],
       waMessage:
-        "Hi, I want spoken Arabic classes in Riyadh. Please share the next batch and fees.",
-      cta: "WhatsApp to enroll in Riyadh",
+        "Hi, I want spoken Arabic classes. Please share the next batch and fees.",
+      cta: "WhatsApp to enroll",
       secondary: "Take the 2-minute placement quiz",
     },
     ar: {
-      eyebrow: "حضوري في الرياض · أونلاين مباشر في السعودية",
+      eyebrow: "حصص حضورية · أونلاين مباشر",
       h1: "دورة العربية المحكية",
-      h1Gold: "في الرياض",
-      lead: "عربية محادثة للمقيمين من الهند والفلبين وباكستان — للعمل والتاكسي والسوق، لا لاختبار نحو. دفعات صغيرة في مركز الرياض، أو نفس المعلمون أونلاين مباشر.",
+      h1Gold: "للحياة اليومية",
+      lead: "عربية محكية للمقيمين تُستخدم في العمل وسيارات الأجرة والأسواق. تعلّم في دفعات صغيرة حضورياً أو أونلاين مباشرة مع المعلمين أنفسهم.",
       points: [
         {
           title: "محادثة أولاً لا كتب الفصحى",
-          body: "تتدرّب على عربية الخليج اليومية: التحية، الأسعار، الاتجاهات، العيادة، وحديث المكتب.",
+          body: "تتدرّب على العربية اليومية في التحية والسؤال عن الأسعار والاتجاهات وزيارة العيادة والحديث في المكتب.",
         },
         {
           title: "لغير الناطقين بالعربية",
-          body: "الحصص مريحة للإنجليزية. معظم الطلاب يبدأون من الصفر بعد القدوم للسعودية.",
+          body: "نقدّم الدعم بالإنجليزية في الحصص. يبدأ معظم الطلاب من الصفر.",
         },
         {
-          title: "دفعات الرياض وأونلاين",
-          body: "احضر في الرياض، أو نفس مسار 3 أشهر من جدة أو الدمام أو الخارج.",
+          title: "دفعات حضورية وأونلاين",
+          body: "تابع المسار نفسه لمدة ثلاثة أشهر حضورياً أو عبر الإنترنت مباشرة.",
         },
       ],
       whoTitle: "هذه الدورة تناسبك إذا",
       who: [
-        "تسكن في الرياض وتحتاج العربية للحياة هذا الربع",
-        "أنت مقيم من الهند أو الفلبين أو باكستان أو غير عربي",
+        "تحتاج العربية في حياتك اليومية",
+        "كنت مقيماً وتتعلّم العربية كلغة إضافية",
         "تريد المحادثة لا الفصحى الجامعية",
         "تستطيع 3 أيام في الأسبوع حضورياً أو أونلاين",
       ],
       faqs: [
         {
           q: "هل هي محكية أم فصحى؟",
-          a: "محكية أولاً. نعلّم عربية المحادثة في الرياض والخليج. ستفهم اللافتات والعبارات الرسمية، والهدف هو الكلام.",
+          a: "نركّز على التحدث والاستماع في المحادثات اليومية. ستتعلّم أيضاً فهم اللافتات والعبارات الرسمية الشائعة.",
         },
         {
           q: "أين الحصص الحضورية؟",
-          a: "في أكاديمية عرب برو بالرياض. راسلنا على واتساب لموعد الدفعة القادمة وموقع الصف.",
+          a: "في أكاديمية عرب برو. راسلنا على واتساب لمعرفة موعد الدفعة القادمة وموقع الصف.",
         },
         {
           q: "هل يقبل المبتدئ تماماً؟",
-          a: "نعم. معظم طلاب الرياض يبدأون من الصفر. نحدد مستواك باختبار دقيقتين أو مكالمة واتساب قصيرة.",
+          a: "نعم. يبدأ معظم الطلاب من الصفر. نحدّد مستواك باختبار دقيقتين أو مكالمة واتساب قصيرة.",
         },
       ],
-      waMessage: "مرحباً، أرغب بدورة العربية المحكية في الرياض. أرسلوا موعد الدفعة والرسوم.",
-      cta: "سجّل عبر واتساب في الرياض",
+      waMessage: "مرحباً، أرغب بدورة العربية المحكية. أرسلوا موعد الدفعة والرسوم.",
+      cta: "سجّل عبر واتساب",
       secondary: "اختبار تحديد المستوى خلال دقيقتين",
     },
   },
-  "arabic-crash-course-riyadh": {
+  "arabic-crash-course": {
     en: {
       eyebrow: "3 days a week · 3-month intensive",
       h1: "Arabic crash course",
-      h1Gold: "in Riyadh",
+      h1Gold: "in three months",
       lead: "A short, intensive spoken-Arabic path for expats who need results this quarter — not a two-year diploma. Three live classes a week, small batches, recordings if you miss a day. Most students pick the 3-month package.",
       points: [
         {
@@ -132,7 +132,7 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
           body: "The 3-month package is the full crash path. Enquire on WhatsApp for current fees versus paying monthly.",
         },
         {
-          title: "In-person intensity in Riyadh",
+          title: "Intensive in-person classes",
           body: "Classroom speaking time beats apps. Live online uses the same teachers if you cannot commute.",
         },
       ],
@@ -158,14 +158,14 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
         },
       ],
       waMessage:
-        "Hi, I want the Arabic crash course in Riyadh (3-month intensive). Please share the next start date.",
+        "Hi, I want the 3-month Arabic crash course. Please share the next start date.",
       cta: "Reserve the crash course on WhatsApp",
       secondary: "Compare monthly vs 3-month packages",
     },
     ar: {
       eyebrow: "3 أيام أسبوعياً · مكثّف 3 أشهر",
       h1: "دورة عربية مكثفة",
-      h1Gold: "في الرياض",
+      h1Gold: "في ثلاثة أشهر",
       lead: "مسار محكي قصير للمقيمين الذين يحتاجون نتيجة هذا الربع — لا دبلوما لسنتين. ثلاث حصص مباشرة أسبوعياً، دفعات صغيرة، وتسجيل إن غبت. معظم الطلاب يختارون باقة 3 أشهر.",
       points: [
         {
@@ -177,7 +177,7 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
           body: "باقة 3 أشهر هي المسار المكثّف الكامل. استفسر عبر واتساب عن الرسوم الحالية مقابل الدفع الشهري.",
         },
         {
-          title: "كثافة حضورية في الرياض",
+          title: "حصص حضورية مكثفة",
           body: "الكلام في الصف أقوى من التطبيقات. الأونلاين بنفس المعلمين إن تعذّر الحضور.",
         },
       ],
@@ -203,17 +203,17 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
         },
       ],
       waMessage:
-        "مرحباً، أرغب بالدورة المكثفة في الرياض (3 أشهر). أرسلوا تاريخ البداية القادم.",
+        "مرحباً، أرغب بالدورة المكثفة لمدة ثلاثة أشهر. أرسلوا تاريخ البداية القادم.",
       cta: "احجز المكثّف عبر واتساب",
       secondary: "قارن الباقة الشهرية وباقة 3 أشهر",
     },
   },
   "learn-arabic-fast": {
     en: {
-      eyebrow: "Quick spoken Arabic · Saudi Arabia",
+      eyebrow: "Quick spoken Arabic · Beginner-friendly",
       h1: "Learn Arabic fast",
-      h1Gold: "in Saudi Arabia",
-      lead: "A quick-learning track for beginners who need usable phrases in weeks and confident conversation in about 3 months. Based in Riyadh, open live online to the rest of Saudi and the GCC.",
+      h1Gold: "for daily conversation",
+      lead: "A course for beginners who need practical phrases in the first few weeks and want to build confidence in conversation over three months. Join in person or live online.",
       points: [
         {
           title: "Speed comes from speaking hours",
@@ -225,12 +225,12 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
         },
         {
           title: "Faster than apps, lighter than university",
-          body: "No semester calendar. New Riyadh batches start when a small group fills.",
+          body: "New batches start when a small group fills.",
         },
       ],
       whoTitle: "For people who say “I need Arabic quickly”",
       who: [
-        "New arrivals in Riyadh, Jeddah, or Dammam",
+        "New arrivals who need practical Arabic",
         "Professionals with a promotion or client-facing role",
         "Spouses who handle school, drivers, and clinics",
         "Anyone who wasted a year on apps and wants a deadline",
@@ -250,15 +250,15 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
         },
       ],
       waMessage:
-        "Hi, I want to learn spoken Arabic fast in Saudi. I am a beginner. Please advise the next batch.",
+        "Hi, I want to learn spoken Arabic quickly. I am a beginner. Please share the next batch details.",
       cta: "Start the quick track on WhatsApp",
       secondary: "See if you are beginner or intermediate",
     },
     ar: {
-      eyebrow: "عربية محكية سريعة · السعودية",
+      eyebrow: "عربية محكية سريعة · للمبتدئين",
       h1: "تعلّم العربية بسرعة",
-      h1Gold: "في السعودية",
-      lead: "مسار سريع للمبتدئين الذين يحتاجون جملاً عملية خلال أسابيع ومحادثة واثقة خلال نحو 3 أشهر. المقر في الرياض، وأونلاين مباشر لبقية السعودية والخليج.",
+      h1Gold: "للمحادثة اليومية",
+      lead: "مسار للمبتدئين لتعلّم عبارات عملية خلال أسابيع والتحدث بثقة خلال نحو ثلاثة أشهر. انضم حضورياً أو عبر الإنترنت مباشرة.",
       points: [
         {
           title: "السرعة من ساعات الكلام",
@@ -270,12 +270,12 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
         },
         {
           title: "أسرع من التطبيقات وأخف من الجامعة",
-          body: "بلا تقويم فصول. دفعات الرياض تبدأ عندما تكتمل مجموعة صغيرة.",
+          body: "تبدأ الدفعات الجديدة عند اكتمال مجموعة صغيرة.",
         },
       ],
       whoTitle: "لمن يقول «أحتاج العربية بسرعة»",
       who: [
-        "قادمون جدد إلى الرياض أو جدة أو الدمام",
+        "مقيمون جدد يحتاجون العربية في حياتهم اليومية",
         "مهنيون في دور يواجه العملاء",
         "أزواج يتولون المدرسة والسائق والعيادة",
         "من ضيّع عاماً على التطبيقات ويريد موعداً نهائياً",
@@ -295,36 +295,36 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
         },
       ],
       waMessage:
-        "مرحباً، أريد تعلّم العربية المحكية بسرعة في السعودية. أنا مبتدئ. انصحوني بالدفعة القادمة.",
+        "مرحباً، أريد تعلّم العربية المحكية بسرعة. أنا مبتدئ. أرسلوا تفاصيل الدفعة القادمة.",
       cta: "ابدأ المسار السريع عبر واتساب",
       secondary: "اعرف إن كنت مبتدئاً أو متوسطاً",
     },
   },
-  "arabic-for-expats-riyadh": {
+  "arabic-for-expats": {
     en: {
-      eyebrow: "Indian · Filipino · Pakistani · other non-Arabs",
+      eyebrow: "Spoken Arabic for non-native speakers",
       h1: "Arabic for expats",
-      h1Gold: "in Riyadh",
-      lead: "English-friendly spoken Arabic for people who did not grow up with the language. Nurses, engineers, teachers, drivers’ families, and office staff in Riyadh use this to handle HR, neighbours, and hospital wards.",
+      h1Gold: "for everyday conversations",
+      lead: "Spoken Arabic with support in English for people who did not grow up speaking Arabic. Practise the conversations you need at work, at the hospital, and with neighbours.",
       points: [
         {
           title: "You will not be the only non-Arab in class",
           body: "Batches are built for expats. Teachers explain in simple English, then lock the hour on speaking Arabic.",
         },
         {
-          title: "Riyadh situations, not textbook Cairo",
-          body: "Phrases for compounds, malls, absher appointments, and Saudi workplace politeness.",
+          title: "Arabic for everyday situations",
+          body: "Practise phrases for shopping, appointments, and polite conversations at work.",
         },
         {
-          title: "Same course if your spouse is in India",
-          body: "They can join the live online track while you sit in the Riyadh room — one academy, two rooms.",
+          title: "The same course for family members online",
+          body: "They can follow the same curriculum live online while you attend in person.",
         },
       ],
       whoTitle: "Made for non-native speakers",
       who: [
-        "Indian professionals and families in Riyadh and the Eastern Province",
-        "Filipino and Pakistani colleagues who need clinic and office Arabic",
-        "New GCC arrivals who searched “Arabic classes for expats”",
+        "Professionals and families who need Arabic for daily life",
+        "Healthcare and office staff who need Arabic at work",
+        "New arrivals looking for conversational Arabic classes",
         "Anyone tired of MSA YouTube aimed at Arab school kids",
       ],
       faqs: [
@@ -337,39 +337,39 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
           a: "Yes. The common language in the room is English plus the Arabic you are learning. That is the point.",
         },
         {
-          q: "Can my family in India join?",
+          q: "Can my family join online?",
           a: "Yes — live online with the same teachers. Enrollment is still WhatsApp, no long checkout.",
         },
       ],
       waMessage:
-        "Hi, I am an expat in Riyadh and I want spoken Arabic classes for non-native speakers. Please share batches.",
-      cta: "WhatsApp — expat batch in Riyadh",
-      secondary: "View online levels if you are not in Riyadh",
+        "Hi, I am an expat looking for spoken Arabic classes for non-native speakers. Please share the upcoming batches.",
+      cta: "Ask about expat classes on WhatsApp",
+      secondary: "View online course levels",
     },
     ar: {
-      eyebrow: "هنود · فلبينيون · باكستانيون · مقيمون غير عرب",
+      eyebrow: "عربية محكية لغير الناطقين بها",
       h1: "العربية للمقيمين",
-      h1Gold: "في الرياض",
-      lead: "عربية محكية مريحة للإنجليزية لمن لم ينشأ على اللغة. ممرضون ومهندسون ومعلمون وعائلات وموظفون في الرياض يستخدمونها للموارد البشرية والجيران وأقسام المستشفى.",
+      h1Gold: "للمحادثات اليومية",
+      lead: "عربية محكية مع دعم بالإنجليزية لمن لم ينشأ على اللغة. تدرّب على المحادثات التي تحتاجها في العمل والمستشفى ومع الجيران.",
       points: [
         {
           title: "لن تكون غير العربي الوحيد",
           body: "الدفعات للمقيمين. المعلمون يشرحون بإنجليزية بسيطة ثم يثبّتون الساعة على الكلام بالعربية.",
         },
         {
-          title: "مواقف الرياض لا كتاب القاهرة",
-          body: "جمل للمجمّعات والمول ومواعيد أبشر ولباقة مكتب سعودية.",
+          title: "العربية في المواقف اليومية",
+          body: "تدرّب على عبارات التسوّق وحجز المواعيد والحديث بلباقة في العمل.",
         },
         {
-          title: "نفس الدورة إن كان الأهل في الهند",
-          body: "ينضمون أونلاين مباشر وأنت في صف الرياض — أكاديمية واحدة.",
+          title: "نفس الدورة لأفراد العائلة أونلاين",
+          body: "يمكنهم متابعة المنهج نفسه عبر الإنترنت مباشرة بينما تحضر الحصص في الصف.",
         },
       ],
       whoTitle: "لغير الناطقين بالعربية",
       who: [
-        "المهنيون والعائلات من الهند في الرياض والشرقية",
-        "زملاء فلبينيون وباكستانيون يحتاجون عربية العيادة والمكتب",
-        "قادمون جدد للخليج بحثوا عن دورة للمقيمين",
+        "مهنيون وعائلات يحتاجون العربية في الحياة اليومية",
+        "عاملون في العيادات والمكاتب يحتاجون العربية في العمل",
+        "مقيمون جدد يبحثون عن دورة محادثة بالعربية",
         "من ملّ يوتيوب الفصحى الموجّه لأطفال عرب",
       ],
       faqs: [
@@ -382,30 +382,30 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
           a: "نعم. لغة الغرفة المشتركة الإنجليزية إضافة للعربية التي تتعلمها. هذا هو المقصود.",
         },
         {
-          q: "هل تلتحق عائلتي في الهند؟",
+          q: "هل يمكن لعائلتي الانضمام أونلاين؟",
           a: "نعم — أونلاين مباشر بنفس المعلمين. التسجيل عبر واتساب.",
         },
       ],
       waMessage:
-        "مرحباً، أنا مقيم في الرياض وأريد دورة عربية محكية لغير الناطقين. أرسلوا مواعيد الدفعات.",
-      cta: "واتساب — دفعة المقيمين في الرياض",
-      secondary: "شاهد المستويات الأونلاين إن لم تكن في الرياض",
+        "مرحباً، أنا مقيم وأريد دورة عربية محكية لغير الناطقين بها. أرسلوا مواعيد الدفعات.",
+      cta: "اسأل عن حصص المقيمين عبر واتساب",
+      secondary: "اطّلع على مستويات الدورات أونلاين",
     },
   },
-  "online-arabic-saudi-gcc": {
+  "online-arabic": {
     en: {
-      eyebrow: "Live online · Saudi · UAE · Qatar · Kuwait",
+      eyebrow: "Live online · Beginner and Intermediate",
       h1: "Online spoken Arabic",
-      h1Gold: "from Saudi & the GCC",
-      lead: "Same Riyadh teachers, live on video. Built for learners in Jeddah, Dammam, Dubai, Abu Dhabi, Doha, and Kuwait City who cannot sit in our Riyadh classroom — and for family in India who want the same syllabus.",
+      h1Gold: "with live instruction",
+      lead: "Learn spoken Arabic over video with the same teachers and curriculum as our in-person classes.",
       points: [
         {
           title: "Live, not a pre-recorded dump",
-          body: "Two live online tracks (Beginner and Intermediate) plus the full 3-month spoken path if you want Riyadh intensity from home. Enquire for current fees.",
+          body: "Choose a live Beginner or Intermediate course or take the full three-month intensive course from home. Ask us for current fees.",
         },
         {
-          title: "Gulf time zones, English support",
-          body: "You practise Saudi/Gulf conversation. Teachers answer in English when you get stuck.",
+          title: "English support during class",
+          body: "Practise everyday Arabic conversation. Teachers can help in English when needed.",
         },
         {
           title: "Recordings + WhatsApp group",
@@ -414,14 +414,14 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
       ],
       whoTitle: "Join online if you are",
       who: [
-        "In Jeddah, Dammam, Khobar, or elsewhere in Saudi outside Riyadh",
-        "In the UAE, Qatar, Kuwait, Bahrain, or Oman",
-        "In India and want a Gulf-speaking teacher, not a generic MSA MOOC",
-        "In Riyadh but prefer home after work",
+        "Unable to attend in person",
+        "Looking for a live beginner or intermediate course",
+        "Interested in practising conversation with a teacher",
+        "Prefer to study from home after work",
       ],
       faqs: [
         {
-          q: "Is online the same as the Riyadh crash course?",
+          q: "Is the online course the same as the in-person crash course?",
           a: "Same teachers and spoken-first method. In-person has more room energy. Online 8-week levels are a lighter weekly load; ask WhatsApp which batch matches your deadline.",
         },
         {
@@ -430,27 +430,27 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
         },
         {
           q: "Can I switch to in-person later?",
-          a: "Yes, if you move to Riyadh. Tell admissions on WhatsApp and we place you in a running batch.",
+          a: "Yes. Contact admissions on WhatsApp to arrange a place in an in-person batch.",
         },
       ],
       waMessage:
-        "Hi, I want live online spoken Arabic from Saudi/GCC. Please share beginner and intermediate options.",
+        "Hi, I want live online spoken Arabic classes. Please share the beginner and intermediate options.",
       cta: "Enroll online on WhatsApp",
       secondary: "See beginner vs intermediate levels",
     },
     ar: {
-      eyebrow: "أونلاين مباشر · السعودية · الإمارات · قطر · الكويت",
+      eyebrow: "أونلاين مباشر · مبتدئ ومتوسط",
       h1: "عربية محكية أونلاين",
-      h1Gold: "من السعودية والخليج",
-      lead: "نفس معلمي الرياض، مباشرة على الفيديو. لمتعلمي جدة والدمام ودبي وأبوظبي والدوحة والكويت ممن لا يحضرون صف الرياض — ولأهل في الهند يريدون نفس المنهج.",
+      h1Gold: "مع معلمين في حصص مباشرة",
+      lead: "تعلّم العربية المحكية عبر الفيديو مع معلمي الحصص الحضورية وبالمنهج نفسه.",
       points: [
         {
           title: "مباشر لا تسجيلات مكدّسة",
-          body: "مساران أونلاين (مبتدئ ومتوسط) إضافة لمسار 3 أشهر إن أردت كثافة الرياض من البيت. استفسر عن الرسوم الحالية.",
+          body: "اختر مستوى المبتدئ أو المتوسط عبر الإنترنت، أو تابع المسار المكثف لثلاثة أشهر من المنزل. استفسر عن الرسوم الحالية.",
         },
         {
-          title: "توقيت الخليج ودعم بالإنجليزية",
-          body: "تتدرّب على محادثة سعودية/خليجية. المعلمون يجيبون بالإنجليزية عند التعثّر.",
+          title: "دعم بالإنجليزية أثناء الحصص",
+          body: "تدرّب على المحادثات اليومية بالعربية. يساعدك المعلمون بالإنجليزية عند الحاجة.",
         },
         {
           title: "تسجيلات ومجموعة واتساب",
@@ -459,14 +459,14 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
       ],
       whoTitle: "انضم أونلاين إذا كنت",
       who: [
-        "في جدة أو الدمام أو الخبر أو خارج الرياض",
-        "في الإمارات أو قطر أو الكويت أو البحرين أو عُمان",
-        "في الهند وتريد معلماً خليجياً لا دورة فصحى عامة",
-        "في الرياض وتفضّل البيت بعد العمل",
+        "لا تستطيع حضور الحصص في الصف",
+        "تبحث عن دورة مباشرة للمبتدئين أو للمستوى المتوسط",
+        "تريد التدرّب على المحادثة مع معلم",
+        "تفضّل الدراسة من المنزل بعد العمل",
       ],
       faqs: [
         {
-          q: "هل الأونلاين مثل مكثّف الرياض؟",
+          q: "هل الدورة أونلاين مثل الدورة المكثفة الحضورية؟",
           a: "نفس المعلمون ومنهج المحادثة. الحضوري فيه طاقة الصف. مستويات 8 أسابيع أخف أسبوعياً — اسأل واتساب أي دفعة تناسب مهلتك.",
         },
         {
@@ -475,11 +475,11 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
         },
         {
           q: "هل أنتقل للحضوري لاحقاً؟",
-          a: "نعم إن انتقلت للرياض. أخبر القبول على واتساب ونضعك في دفعة جارية.",
+          a: "نعم. تواصل مع فريق القبول عبر واتساب للانضمام إلى دفعة حضورية.",
         },
       ],
       waMessage:
-        "مرحباً، أريد العربية المحكية أونلاين مباشر من السعودية/الخليج. أرسلوا خيارات المبتدئ والمتوسط.",
+        "مرحباً، أريد حصص العربية المحكية أونلاين مباشرة. أرسلوا خيارات المبتدئ والمتوسط.",
       cta: "سجّل أونلاين عبر واتساب",
       secondary: "شاهد مستوى المبتدئ والمتوسط",
     },
@@ -487,9 +487,9 @@ export const LANDINGS: Record<LandingSlug, Record<Locale, LandingCopy>> = {
 }
 
 export const LANDING_NAV: { slug: LandingSlug; en: string; ar: string }[] = [
-  { slug: "spoken-arabic-riyadh", en: "Spoken Arabic in Riyadh", ar: "العربية المحكية في الرياض" },
-  { slug: "arabic-crash-course-riyadh", en: "Crash course", ar: "دورة مكثفة" },
+  { slug: "spoken-arabic", en: "Spoken Arabic", ar: "العربية المحكية" },
+  { slug: "arabic-crash-course", en: "Crash course", ar: "دورة مكثفة" },
   { slug: "learn-arabic-fast", en: "Learn Arabic fast", ar: "تعلّم بسرعة" },
-  { slug: "arabic-for-expats-riyadh", en: "For expats", ar: "للمقيمين" },
-  { slug: "online-arabic-saudi-gcc", en: "Online Saudi & GCC", ar: "أونلاين السعودية والخليج" },
+  { slug: "arabic-for-expats", en: "For expats", ar: "للمقيمين" },
+  { slug: "online-arabic", en: "Online Arabic", ar: "العربية أونلاين" },
 ]

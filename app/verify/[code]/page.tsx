@@ -45,7 +45,7 @@ export default async function VerifyCertificatePage({
     <main className="min-h-screen bg-[#f4f0e8] px-4 py-12">
       <div className="mx-auto max-w-3xl">
         <p className="text-center text-xs font-semibold tracking-[0.2em] text-[#c4962a] uppercase">
-          Arab Pro Academy · Riyadh
+          Arab Pro Academy
         </p>
         {!cert ? (
           <div className="mt-8 rounded-3xl border border-rose-200 bg-white p-10 text-center">
@@ -86,7 +86,7 @@ export default async function VerifyCertificatePage({
                 <span className="font-mono font-semibold text-navy">{cert.code}</span>
               </p>
               <p className="mt-10 text-xs text-gray-400">
-                Spoken Arabic · Arab Pro Academy, Riyadh
+                Spoken Arabic · Arab Pro Academy
               </p>
             </div>
           </div>

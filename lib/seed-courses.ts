@@ -12,7 +12,7 @@ const COURSES = [
     name: "Spoken Arabic — 3 months (in person)",
     kind: "IN_PERSON" as const,
     description:
-      "Riyadh in-person program. 3 days a week from greetings to workplace conversation.",
+      "In-person program. 3 days a week from greetings to workplace conversation.",
     durationLabel: "3 months · 12 weeks",
     sortOrder: 0,
     weeks: IN_PERSON_WEEKS,

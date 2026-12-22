@@ -1,6 +1,6 @@
 # Arab Pro Academy
 
-Next.js marketing site + admin panel for spoken Arabic courses in Riyadh.
+Next.js marketing site + admin panel for spoken Arabic courses.
 
 ## Stack (Hostinger-ready)
 

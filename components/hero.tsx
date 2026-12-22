@@ -29,7 +29,7 @@ export function Hero({
         <div className="animate-fade-up mb-5 flex justify-center sm:mb-8">
           <Image
             src={LOGO_SRC}
-            alt="Arab Pro Academy logo — spoken Arabic school in Riyadh for non-native speakers"
+            alt="Arab Pro Academy logo — spoken Arabic school for non-native speakers"
             width={160}
             height={160}
             className="h-28 w-28 rounded-full object-contain shadow-2xl shadow-gold/20 sm:h-40 sm:w-40"

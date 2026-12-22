@@ -13,28 +13,24 @@ export const SITE_PHONE = "+966574915561"
 export const SITE_EMAIL = "arabpacademy@gmail.com"
 
 const TITLES: Record<Locale, string> = {
-  en: "Spoken Arabic Crash Course in Riyadh for Expats | Arab Pro Academy",
-  ar: "دورة عربية محكية مكثفة في الرياض للمقيمين | أكاديمية عرب برو",
+  en: "Spoken Arabic Crash Course for Expats | Arab Pro Academy",
+  ar: "دورة عربية محكية مكثفة للمقيمين | أكاديمية عرب برو",
 }
 
 const DESCRIPTIONS: Record<Locale, string> = {
-  en: "Crash-course spoken Arabic in Riyadh for Indian, Filipino, and Pakistani expats. Learn conversation fast — 3 days a week, 3-month intensive, or live online across Saudi and the GCC. Enroll on WhatsApp.",
-  ar: "دورة عربية محكية مكثفة في الرياض للمقيمين من الهند والفلبين وباكستان. تعلّم المحادثة بسرعة — 3 أيام أسبوعياً، مسار 3 أشهر، أو أونلاين مباشر في السعودية والخليج. التسجيل عبر واتساب.",
+  en: "Build spoken Arabic skills in three months with classes three days a week, in person or live online. Enroll on WhatsApp.",
+  ar: "طوّر مهارات المحادثة بالعربية خلال ثلاثة أشهر، بثلاثة أيام دراسية أسبوعياً حضورياً أو عبر الإنترنت مباشرة. التسجيل عبر واتساب.",
 }
 
 export const SEO_KEYWORDS = [
-  "spoken Arabic classes Riyadh",
-  "Arabic crash course Riyadh",
-  "learn Arabic fast Saudi",
-  "conversational Arabic for expats Riyadh",
-  "Arabic course for Indians in Riyadh",
-  "quick spoken Arabic course Saudi Arabia",
-  "intensive Arabic classes Riyadh",
-  "Arabic classes for Filipino expats Riyadh",
-  "online spoken Arabic Jeddah Dammam",
-  "live online Arabic UAE Qatar Kuwait",
+  "spoken Arabic classes",
+  "Arabic crash course",
+  "learn Arabic fast",
+  "conversational Arabic for expats",
+  "Arabic course for non-native speakers",
+  "intensive Arabic classes",
+  "live online spoken Arabic",
   "3 month Arabic crash course",
-  "Arabic institute Riyadh expats",
 ]
 
 export function absoluteUrl(path = "/") {
@@ -53,9 +49,7 @@ export function localizedUrl(path: string, locale: Locale) {
 
 export function languageAlternates(path = "/") {
   return {
-    "en-SA": localizedUrl(path, "en"),
-    "en-AE": localizedUrl(path, "en"),
-    "en-IN": localizedUrl(path, "en"),
+    en: localizedUrl(path, "en"),
     ar: localizedUrl(path, "ar"),
     "x-default": localizedUrl(path, "en"),
   }
@@ -67,11 +61,11 @@ type PageKey =
   | "privacy"
   | "terms"
   | "verify"
-  | "spokenArabicRiyadh"
+  | "spokenArabic"
   | "crashCourse"
   | "learnFast"
-  | "expatsRiyadh"
-  | "onlineGcc"
+  | "expats"
+  | "onlineArabic"
 
 const PAGE_COPY: Record<
   PageKey,
@@ -85,7 +79,7 @@ const PAGE_COPY: Record<
     en: {
       title: "Spoken Arabic Placement Quiz for Beginners",
       description:
-        "2-minute placement for non-native speakers. Find out if Beginner or Intermediate spoken Arabic in Riyadh or online fits you, then enroll on WhatsApp.",
+        "Take a two-minute placement quiz to find your level for in-person or online spoken Arabic classes, then enroll on WhatsApp.",
     },
     ar: {
       title: "اختبار تحديد مستوى العربية المحكية",
@@ -97,93 +91,93 @@ const PAGE_COPY: Record<
     en: {
       title: "Privacy Policy",
       description:
-        "How Arab Pro Academy in Riyadh collects and uses enrollment details for spoken Arabic classes.",
+        "How Arab Pro Academy collects and uses enrollment details for spoken Arabic classes.",
     },
     ar: {
       title: "سياسة الخصوصية",
-      description: "كيف تجمع أكاديمية عرب برو في الرياض بيانات التسجيل لدورات العربية المحكية.",
+      description: "كيف تجمع أكاديمية عرب برو بيانات التسجيل لدورات العربية المحكية وتستخدمها.",
     },
   },
   terms: {
     en: {
       title: "Terms",
       description:
-        "Enrollment, fees, and fluency guarantee for spoken Arabic classes at Arab Pro Academy, Riyadh.",
+        "Enrollment, fees, and fluency guarantee for spoken Arabic classes at Arab Pro Academy.",
     },
     ar: {
       title: "الشروط",
-      description: "التسجيل والرسوم وضمان الطلاقة لدورات العربية المحكية في أكاديمية عرب برو بالرياض.",
+      description: "التسجيل والرسوم وضمان الطلاقة لدورات العربية المحكية في أكاديمية عرب برو.",
     },
   },
   verify: {
     en: {
       title: "Verify Arabic Course Certificate",
       description:
-        "Confirm a spoken Arabic certificate issued by Arab Pro Academy in Riyadh, Saudi Arabia.",
+        "Confirm a spoken Arabic certificate issued by Arab Pro Academy.",
     },
     ar: {
       title: "التحقق من شهادة دورة العربية",
-      description: "تأكيد شهادة العربية المحكية الصادرة عن أكاديمية عرب برو في الرياض.",
+      description: "تأكيد شهادة العربية المحكية الصادرة عن أكاديمية عرب برو.",
     },
   },
-  spokenArabicRiyadh: {
+  spokenArabic: {
     en: {
-      title: "Spoken Arabic Classes in Riyadh for Expats",
+      title: "Spoken Arabic Classes for Expats",
       description:
-        "Conversational Arabic in Riyadh for Indian, Filipino, and Pakistani expats. Small batches, spoken-first, WhatsApp enrollment. In-person or live online.",
+        "Practise spoken Arabic in small groups, in person or live online. Enroll on WhatsApp.",
     },
     ar: {
-      title: "دورة العربية المحكية في الرياض للمقيمين",
+      title: "دورة العربية المحكية للمقيمين",
       description:
-        "عربية محادثة في الرياض للمقيمين من الهند والفلبين وباكستان. دفعات صغيرة، محادثة أولاً، التسجيل عبر واتساب. حضوري أو أونلاين مباشر.",
+        "تدرّب على المحادثة بالعربية في دفعات صغيرة، حضورياً أو عبر الإنترنت مباشرة. التسجيل عبر واتساب.",
     },
   },
   crashCourse: {
     en: {
-      title: "Arabic Crash Course in Riyadh | 3-Month Intensive",
+      title: "Arabic Crash Course | 3-Month Intensive",
       description:
-        "Intensive spoken Arabic crash course in Riyadh. 3 days a week for 3 months. Built for expats who need conversation fast. Enroll on WhatsApp.",
+        "Learn conversational Arabic in an intensive course that meets three days a week for three months. Enroll on WhatsApp.",
     },
     ar: {
-      title: "دورة عربية مكثفة في الرياض | 3 أشهر",
+      title: "دورة عربية مكثفة | 3 أشهر",
       description:
-        "دورة عربية محكية مكثفة في الرياض. 3 أيام أسبوعياً لمدة 3 أشهر. للمقيمين الذين يحتاجون المحادثة بسرعة. التسجيل عبر واتساب.",
+        "دورة مكثفة في العربية المحكية، ثلاثة أيام أسبوعياً لمدة ثلاثة أشهر. التسجيل عبر واتساب.",
     },
   },
   learnFast: {
     en: {
-      title: "Learn Arabic Fast in Saudi Arabia | Quick Spoken Course",
+      title: "Learn Arabic Fast | Spoken Arabic Course",
       description:
-        "Learn spoken Arabic fast in Saudi Arabia. Beginner-friendly 3-month path in Riyadh or live online. Greetings to workplace talk. WhatsApp to start.",
+        "Learn spoken Arabic for everyday life and work in a three-month beginner course, in person or live online. Enroll on WhatsApp.",
     },
     ar: {
-      title: "تعلّم العربية بسرعة في السعودية | دورة محكية",
+      title: "تعلّم العربية بسرعة | دورة محكية",
       description:
-        "تعلّم العربية المحكية بسرعة في السعودية. مسار 3 أشهر للمبتدئين في الرياض أو أونلاين مباشر. من التحية إلى حديث العمل. ابدأ عبر واتساب.",
+        "تعلّم المحادثة بالعربية للحياة اليومية والعمل في مسار للمبتدئين مدّته ثلاثة أشهر، حضورياً أو عبر الإنترنت مباشرة. التسجيل عبر واتساب.",
     },
   },
-  expatsRiyadh: {
+  expats: {
     en: {
-      title: "Arabic Classes for Indian Expats in Riyadh",
+      title: "Arabic Classes for Expats | English Support",
       description:
-        "English-friendly spoken Arabic for Indian, Filipino, and Pakistani expats in Riyadh. Daily life, clinic, and office conversation. Enroll on WhatsApp.",
+        "Spoken Arabic with English support for expats. Practise conversations for daily life, clinic visits, and work. Enroll on WhatsApp.",
     },
     ar: {
-      title: "دورة عربية للمقيمين الهنود في الرياض",
+      title: "دورة عربية للمقيمين مع دعم بالإنجليزية",
       description:
-        "عربية محكية مريحة للإنجليزية للمقيمين من الهند والفلبين وباكستان في الرياض. حياة يومية وعيادة ومكتب. التسجيل عبر واتساب.",
+        "عربية محكية للمقيمين مع دعم بالإنجليزية. تدرّب على محادثات الحياة اليومية وزيارات العيادة والعمل. التسجيل عبر واتساب.",
     },
   },
-  onlineGcc: {
+  onlineArabic: {
     en: {
-      title: "Online Spoken Arabic Classes in Saudi & GCC",
+      title: "Live Online Spoken Arabic Classes",
       description:
-        "Live online spoken Arabic from Riyadh teachers. For Jeddah, Dammam, UAE, Qatar, Kuwait, and India. Beginner and intermediate tracks. WhatsApp enroll.",
+        "Practise spoken Arabic in live online classes for beginner and intermediate learners. Enroll on WhatsApp.",
     },
     ar: {
-      title: "دورة عربية محكية أونلاين في السعودية والخليج",
+      title: "دورة عربية محكية أونلاين مباشرة",
       description:
-        "عربية محكية أونلاين مباشر مع معلمي الرياض. لجدة والدمام والإمارات وقطر والكويت والهند. مبتدئ ومتوسط. التسجيل عبر واتساب.",
+        "تدرّب على العربية المحكية في حصص مباشرة عبر الإنترنت للمستويين المبتدئ والمتوسط. التسجيل عبر واتساب.",
     },
   },
 }
@@ -194,11 +188,11 @@ const PATH_BY_PAGE: Record<PageKey, string> = {
   privacy: "/privacy",
   terms: "/terms",
   verify: "/verify",
-  spokenArabicRiyadh: "/spoken-arabic-riyadh",
-  crashCourse: "/arabic-crash-course-riyadh",
+  spokenArabic: "/spoken-arabic",
+  crashCourse: "/arabic-crash-course",
   learnFast: "/learn-arabic-fast",
-  expatsRiyadh: "/arabic-for-expats-riyadh",
-  onlineGcc: "/online-arabic-saudi-gcc",
+  expats: "/arabic-for-expats",
+  onlineArabic: "/online-arabic",
 }
 
 export function buildPageMetadata(
@@ -209,7 +203,6 @@ export function buildPageMetadata(
   const copy = PAGE_COPY[page][locale]
   const path = extraPath || PATH_BY_PAGE[page]
   const url = localizedUrl(path, locale)
-  const ogLocale = locale === "ar" ? "ar_SA" : "en_SA"
 
   return {
     metadataBase: new URL(SITE_URL),
@@ -235,8 +228,6 @@ export function buildPageMetadata(
     },
     openGraph: {
       type: "website",
-      locale: ogLocale,
-      alternateLocale: locale === "ar" ? ["en_SA", "en_IN", "en_AE"] : ["ar_SA", "en_IN", "en_AE"],
       url,
       siteName: SITE_NAME,
       title: copy.title,
@@ -246,7 +237,7 @@ export function buildPageMetadata(
           url: "/opengraph-image",
           width: 1200,
           height: 630,
-          alt: "Spoken Arabic crash course in Riyadh for Indian and GCC expats",
+          alt: "Spoken Arabic crash course for expats",
         },
       ],
     },
@@ -255,22 +246,16 @@ export function buildPageMetadata(
       title: copy.title,
       description: copy.description,
     },
-    other: {
-      "geo.region": "SA-01",
-      "geo.placename": "Riyadh",
-      "geo.position": "24.7136;46.6753",
-      ICBM: "24.7136, 46.6753",
-    },
   }
 }
 
 export function organizationJsonLd() {
   return {
     "@context": "https://schema.org",
-    "@type": ["EducationalOrganization", "LocalBusiness"],
+    "@type": "EducationalOrganization",
     "@id": `${SITE_URL}/#organization`,
     name: SITE_NAME,
-    alternateName: ["أكاديمية عرب برو", "Arab Pro Academy Riyadh"],
+    alternateName: "أكاديمية عرب برو",
     url: SITE_URL,
     telephone: SITE_PHONE,
     email: SITE_EMAIL,
@@ -281,34 +266,13 @@ export function organizationJsonLd() {
     knowsAbout: [
       "Spoken Arabic crash course",
       "Conversational Arabic for expats",
-      "Arabic classes in Riyadh",
-      "Live online Arabic Saudi GCC",
-    ],
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Riyadh",
-      addressRegion: "Riyadh Province",
-      addressCountry: "SA",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 24.7136,
-      longitude: 46.6753,
-    },
-    areaServed: [
-      { "@type": "City", name: "Riyadh" },
-      { "@type": "Country", name: "Saudi Arabia" },
-      { "@type": "Country", name: "United Arab Emirates" },
-      { "@type": "Country", name: "Qatar" },
-      { "@type": "Country", name: "Kuwait" },
-      { "@type": "Country", name: "Bahrain" },
-      { "@type": "Country", name: "Oman" },
-      { "@type": "Country", name: "India" },
+      "In-person Arabic classes",
+      "Live online Arabic classes",
     ],
     audience: {
       "@type": "Audience",
       audienceType:
-        "Indian, Filipino, and Pakistani expats in Riyadh; non-native speakers learning spoken Arabic",
+        "Expats and other non-native speakers learning spoken Arabic",
     },
     priceRange: "SAR",
     currenciesAccepted: "SAR",
@@ -321,21 +285,21 @@ export function courseJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "Course",
-    name: "Spoken Arabic Crash Course for Expats in Riyadh",
+    name: "Spoken Arabic Crash Course for Expats",
     description:
-      "3-month intensive spoken Arabic in Riyadh for Indian and other non-native expats, plus live online classes across Saudi Arabia and the GCC.",
+      "Three-month intensive spoken Arabic course for non-native speakers, available in person or live online.",
     url: SITE_URL,
     inLanguage: "ar",
     availableLanguage: ["en", "ar"],
     educationalLevel: "Beginner to Intermediate",
-    teaches: "Spoken Saudi and Gulf Arabic conversation",
+    teaches: "Everyday spoken Arabic conversation",
     provider: { "@id": `${SITE_URL}/#organization` },
     offers: [
       {
         "@type": "Offer",
         name: "3-Month Spoken Arabic Crash Course",
         availability: "https://schema.org/InStock",
-        url: `${SITE_URL}/arabic-crash-course-riyadh`,
+        url: `${SITE_URL}/arabic-crash-course`,
       },
       {
         "@type": "Offer",
@@ -347,21 +311,16 @@ export function courseJsonLd() {
     hasCourseInstance: [
       {
         "@type": "CourseInstance",
-        name: "In-person spoken Arabic — Riyadh",
+        name: "In-person spoken Arabic",
         courseMode: "Onsite",
         location: {
           "@type": "Place",
           name: "Arab Pro Academy",
-          address: {
-            "@type": "PostalAddress",
-            addressLocality: "Riyadh",
-            addressCountry: "SA",
-          },
         },
       },
       {
         "@type": "CourseInstance",
-        name: "Live online spoken Arabic — GCC & India",
+        name: "Live online spoken Arabic",
         courseMode: "Online",
       },
     ],

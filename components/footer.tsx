@@ -40,7 +40,7 @@ export function Footer({
             <div className="mb-4 flex items-center gap-3">
               <Image
                 src={LOGO_SRC}
-                alt="Arab Pro Academy — learn spoken Arabic in Riyadh"
+                alt="Arab Pro Academy — learn spoken Arabic"
                 width={56}
                 height={56}
                 className="h-12 w-12 rounded-full object-contain sm:h-14 sm:w-14"
@@ -56,7 +56,7 @@ export function Footer({
                   {t.brand}
                 </div>
                 <div className="text-xs tracking-widest text-gold uppercase">
-                  Riyadh, KSA
+                  {t.brandTagline}
                 </div>
               </div>
             </div>

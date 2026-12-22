@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og"
 
 export const alt =
-  "Arab Pro Academy — Spoken Arabic crash course in Riyadh for Indian and GCC expats"
+  "Arab Pro Academy — Spoken Arabic crash course for expats"
 export const size = { width: 1200, height: 630 }
 export const contentType = "image/png"
 
@@ -28,7 +28,7 @@ export default function OpenGraphImage() {
             fontWeight: 700,
           }}
         >
-          RIYADH CRASH COURSE · SAUDI · LIVE ONLINE GCC
+          CRASH COURSE · IN PERSON OR LIVE ONLINE
         </div>
         <div
           style={{
@@ -41,7 +41,7 @@ export default function OpenGraphImage() {
             maxWidth: 980,
           }}
         >
-          Spoken Arabic crash course in Riyadh
+          Spoken Arabic crash course
         </div>
         <div
           style={{
@@ -61,7 +61,7 @@ export default function OpenGraphImage() {
             marginTop: 36,
           }}
         >
-          For Indian & GCC expats · In-person or live online
+          For non-native Arabic speakers
         </div>
       </div>
     ),

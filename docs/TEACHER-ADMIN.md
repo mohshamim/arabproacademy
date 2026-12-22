@@ -22,7 +22,7 @@ You do not need a long checkout or a student mobile app.
 
 1. **Leads** — Someone fills the website form. Open Leads, tap WhatsApp, talk to them. Status: Contacted → Interested → Enrolled.
 2. **Students** — On the lead page, use **Enroll as student**, or add them under Students (name + WhatsApp number).
-3. **Batches** — A batch is one group, e.g. “Riyadh evening — September”. Set dates, days, and seats.
+3. **Batches** — A batch is one group, e.g. “Evening group — September”. Set dates, days, and seats.
 4. **Attendance** — Create a session (date + title), mark Present / Late / Absent. Two absences = make-up list (send a recording or extra session).
 5. **Homework** — Open the student, paste the WhatsApp voice or Drive link, score 1–5.
 6. **Quizzes** — Optional short MCQ for vocab/listening. Public placement quiz is at `/placement`. Speaking is scored on Oral exams.

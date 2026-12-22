@@ -3,7 +3,7 @@ import type { Locale } from "@/lib/locale"
 export const COPY = {
   en: {
     brand: "Arab Pro Academy",
-    city: "Riyadh",
+    brandTagline: "Spoken Arabic",
     enroll: "Enroll Now",
     nav: {
       about: "About",
@@ -16,11 +16,11 @@ export const COPY = {
     },
     hero: {
       certified: "Certified",
-      badge: "Crash course now enrolling — Riyadh",
+      badge: "Crash course now enrolling",
       titleLead: "Master",
       titleGold: "Spoken Arabic",
       titleRest: "in Just 3 Months",
-      body: "Spoken Arabic crash course in Riyadh for Indian, Filipino, and Pakistani expats. Learn conversation fast — 3 days a week in person, or live online across Saudi and the GCC.",
+      body: "An intensive spoken Arabic course for expats. Build conversation skills three days a week in person or live online.",
       tagline: "أكاديمية العرب برو — ابدأ رحلتك اليوم",
       ctaPricing: "View Packages & Enquire",
       ctaWhatsapp: "WhatsApp Us",
@@ -30,7 +30,7 @@ export const COPY = {
       eyebrow: "Why Learn Arabic",
       title: "Your Career Deserves",
       titleGold: "This Advantage",
-      body: "Whether you work in Saudi Arabia, the UAE, Qatar, or Kuwait — or join live online from India — spoken Arabic is the skill that moves careers and daily life forward.",
+      body: "Spoken Arabic helps you communicate with confidence at work and in daily life.",
     },
     courses: {
       eyebrow: "What You Get",
@@ -42,7 +42,7 @@ export const COPY = {
       guaranteed: "Guaranteed outcomes",
     },
     online: {
-      subtitle: "Spoken Arabic Program for Expats in Saudi Arabia",
+      subtitle: "Spoken Arabic Program for Expats",
       badge: "New Online Courses • Beginner & Intermediate Levels",
       choose: "Choose Your Level",
       chooseBody: "Two brand-new 8-week online tracks — pick the one that fits you",
@@ -68,13 +68,13 @@ export const COPY = {
       eyebrow: "Who Is It For",
       title: "Built for Every",
       titleGold: "Ambitious Learner",
-      body: "Whether you’re advancing your career, starting fresh in Riyadh, or seeking deeper cultural connection — our program adapts to your goal.",
+      body: "Whether you’re advancing your career, settling into a new community, or seeking a deeper cultural connection, our program adapts to your goal.",
     },
     testimonials: {
       eyebrow: "Success Stories",
       title: "Real Students,",
       titleGold: "Real Results",
-      rating: "4.9/5 from enrolled students in Riyadh",
+      rating: "4.9/5 from enrolled students",
     },
     faq: {
       eyebrow: "Questions",
@@ -107,9 +107,9 @@ export const COPY = {
     },
     footer: {
       blurb:
-        "Helping Indian and other expats in Riyadh master spoken Arabic fast — crash course in person, live online across Saudi and the Gulf.",
+        "Helping expats build spoken Arabic skills quickly with an intensive course in person or live online.",
       seoLine:
-        "Spoken Arabic crash course in Riyadh for non-native speakers. Quick 3-month path. Live online for Jeddah, Dammam, UAE, Qatar, Kuwait, and India.",
+        "A three-month spoken Arabic crash course for non-native speakers, available in person or live online.",
       links: "Quick Links",
       why: "Why Learn Arabic",
       courseDetails: "Course Details",
@@ -146,7 +146,7 @@ export const COPY = {
   },
   ar: {
     brand: "أكاديمية عرب برو",
-    city: "الرياض",
+    brandTagline: "العربية المحكية",
     enroll: "سجّل الآن",
     nav: {
       about: "لماذا العربية",
@@ -159,11 +159,11 @@ export const COPY = {
     },
     hero: {
       certified: "معتمد",
-      badge: "دورة مكثفة — التسجيل مفتوح في الرياض",
+      badge: "دورة مكثفة — التسجيل مفتوح",
       titleLead: "أتقن",
       titleGold: "العربية المحكية",
       titleRest: "خلال 3 أشهر فقط",
-      body: "دورة عربية محكية مكثفة في الرياض للمقيمين من الهند والفلبين وباكستان. تعلّم المحادثة بسرعة — 3 أيام أسبوعياً حضورياً، أو أونلاين مباشر في السعودية والخليج.",
+      body: "دورة مكثفة في العربية المحكية للمقيمين. طوّر مهارات المحادثة ثلاثة أيام أسبوعياً، حضورياً أو عبر الإنترنت مباشرة.",
       tagline: "أكاديمية العرب برو — ابدأ رحلتك اليوم",
       ctaPricing: "شاهد الباقات واستفسر",
       ctaWhatsapp: "واتساب",
@@ -173,7 +173,7 @@ export const COPY = {
       eyebrow: "لماذا تتعلم العربية",
       title: "مسارك المهني يستحق",
       titleGold: "هذا التميّز",
-      body: "سواء تعمل في السعودية أو الإمارات أو قطر أو الكويت — أو تنضم أونلاين من الهند — العربية المحكية هي المهارة التي تحرّك المسار المهني والحياة اليومية.",
+      body: "تساعدك العربية المحكية على التواصل بثقة في العمل والحياة اليومية.",
     },
     courses: {
       eyebrow: "ماذا تحصل عليه",
@@ -185,7 +185,7 @@ export const COPY = {
       guaranteed: "نتائج مضمونة",
     },
     online: {
-      subtitle: "برنامج العربية المحكية للمقيمين في السعودية",
+      subtitle: "برنامج العربية المحكية للمقيمين",
       badge: "دورات أونلاين جديدة • مبتدئ ومتوسط",
       choose: "اختر مستواك",
       chooseBody: "مساران أونلاين لمدة 8 أسابيع — اختر ما يناسبك",
@@ -211,13 +211,13 @@ export const COPY = {
       eyebrow: "لمن هذا البرنامج",
       title: "مصمّم لكل",
       titleGold: "متعلّم طموح",
-      body: "سواء تطوّر مسيرتك، أو بدأت حياة جديدة في الرياض، أو تبحث عن ارتباط ثقافي أعمق — البرنامج يتكيّف مع هدفك.",
+      body: "سواء كنت تطوّر مسيرتك المهنية أو تتأقلم مع مجتمع جديد أو تسعى إلى تواصل ثقافي أعمق، يتكيّف البرنامج مع هدفك.",
     },
     testimonials: {
       eyebrow: "قصص نجاح",
       title: "طلاب حقيقيون،",
       titleGold: "نتائج حقيقية",
-      rating: "4.9/5 من طلابنا في الرياض",
+      rating: "4.9/5 من طلابنا",
     },
     faq: {
       eyebrow: "أسئلة",
@@ -250,9 +250,9 @@ export const COPY = {
     },
     footer: {
       blurb:
-        "نساعد المقيمين من الهند وغيرهم في الرياض على إتقان العربية المحكية بسرعة — دورة مكثفة حضورياً، وأونلاين في السعودية والخليج.",
+        "نساعد المقيمين على تطوير مهارات العربية المحكية بسرعة عبر دورة مكثفة حضورياً أو عبر الإنترنت مباشرة.",
       seoLine:
-        "دورة عربية محكية مكثفة في الرياض لغير الناطقين بها. مسار سريع 3 أشهر. أونلاين لجدة والدمام والإمارات وقطر والكويت والهند.",
+        "دورة مكثفة في العربية المحكية لغير الناطقين بها على مدى ثلاثة أشهر، حضورياً أو عبر الإنترنت مباشرة.",
       links: "روابط سريعة",
       why: "لماذا العربية",
       courseDetails: "تفاصيل الدورة",

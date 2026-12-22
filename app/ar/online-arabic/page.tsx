@@ -5,9 +5,9 @@ import { buildPageMetadata } from "@/lib/seo"
 export const dynamic = "force-dynamic"
 
 export async function generateMetadata(): Promise<Metadata> {
-  return buildPageMetadata("crashCourse", "ar")
+  return buildPageMetadata("onlineArabic", "ar")
 }
 
-export default function ArabicCrashCourseArPage() {
-  return <SeoLanding slug="arabic-crash-course-riyadh" locale="ar" />
+export default function OnlineArabicGccArPage() {
+  return <SeoLanding slug="online-arabic" locale="ar" />
 }
