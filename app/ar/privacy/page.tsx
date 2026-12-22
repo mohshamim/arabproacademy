@@ -29,15 +29,14 @@ export default async function ArabicPrivacyPage() {
         {t.footer.privacy}
       </h1>
       <p className="mt-4 text-sm leading-relaxed text-gray-600">
-        تجمع أكاديمية عرب برو (الرياض، السعودية) الاسم ورقم الجوال واهتمامك
+        تجمع أكاديمية عرب برو الاسم ورقم الجوال واهتمامك
         بالدورة عند إرسال النموذج للتواصل معك بشأن التسجيل. نحتفظ بهذه
         البيانات في قاعدة الأكاديمية وقد تصلنا أيضاً عبر واتساب إذا اخترت
         المحادثة.
       </p>
       <p className="mt-3 text-sm leading-relaxed text-gray-600">
         لا نبيع بياناتك. الوصول محدود لفريق القبول. يمكنك طلب الاطلاع أو
-        التصحيح أو الحذف عبر البريد. هذا الإشعار وفق مبادئ نظام حماية البيانات
-        الشخصية في السعودية لمعهد تدريب صغير.
+        التصحيح أو الحذف عبر البريد.
       </p>
       <LanguageSwitch locale={locale} theme={theme} variant="float" />
       <ThemeToggle theme={theme} locale={locale} variant="float" />

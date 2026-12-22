@@ -22,7 +22,7 @@ export const DEFAULT_CONTACT: SiteContactSettings = {
   phoneDisplay: PHONE_DISPLAY,
   email: EMAIL,
   whatsapp: WHATSAPP_NUMBER,
-  location: "Riyadh, Saudi Arabia",
+  location: "Arab Pro Academy",
   websiteUrl: "",
 }
 
@@ -30,7 +30,7 @@ export const DEFAULT_STATS: SiteStatsSettings = {
   students: "80+",
   successRate: "98%",
   duration: "3 Months",
-  locationLabel: "Riyadh",
+  locationLabel: "In person",
 }
 
 async function getJsonSetting<T>(key: string, fallback: T): Promise<T> {
@@ -45,12 +45,20 @@ async function getJsonSetting<T>(key: string, fallback: T): Promise<T> {
   }
 }
 
+const legacyLocation = /^(?:riyadh(?:,\s*(?:saudi arabia|ksa))?|saudi arabia|ksa|الرياض(?:[،,]\s*السعودية)?|السعودية)$/i
+
 export async function getContactSettings() {
-  return getJsonSetting("contact", DEFAULT_CONTACT)
+  const contact = await getJsonSetting("contact", DEFAULT_CONTACT)
+  return legacyLocation.test(contact.location.trim())
+    ? { ...contact, location: DEFAULT_CONTACT.location }
+    : contact
 }
 
 export async function getStatsSettings() {
-  return getJsonSetting("stats", DEFAULT_STATS)
+  const stats = await getJsonSetting("stats", DEFAULT_STATS)
+  return legacyLocation.test(stats.locationLabel.trim())
+    ? { ...stats, locationLabel: DEFAULT_STATS.locationLabel }
+    : stats
 }
 
 export async function upsertSetting(key: string, value: unknown) {

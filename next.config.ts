@@ -1,6 +1,22 @@
 import type { NextConfig } from "next"
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    const legacyLandingPaths = {
+      "/spoken-arabic-riyadh": "/spoken-arabic",
+      "/arabic-crash-course-riyadh": "/arabic-crash-course",
+      "/arabic-for-expats-riyadh": "/arabic-for-expats",
+      "/online-arabic-saudi-gcc": "/online-arabic",
+    }
+
+    return Object.entries(legacyLandingPaths).flatMap(([source, destination]) =>
+      ["", "/ar"].map((prefix) => ({
+        source: `${prefix}${source}`,
+        destination: `${prefix}${destination}`,
+        permanent: true,
+      })),
+    )
+  },
   images: {
     dangerouslyAllowSVG: true,
     contentDispositionType: "inline",

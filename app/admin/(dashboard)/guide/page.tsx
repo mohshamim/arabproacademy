@@ -16,7 +16,7 @@ const STEPS = [
   {
     href: "/admin/batches",
     title: "3. Put them in a class (batch)",
-    body: "A batch is one group: for example “Riyadh evening — September”. Set dates, days, and how many seats. Open the batch to see the roster.",
+    body: "A batch is one group: for example “Evening group — September”. Set dates, days, and how many seats. Open the batch to see the roster.",
   },
   {
     href: "/admin/attendance",

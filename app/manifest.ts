@@ -2,10 +2,10 @@ import type { MetadataRoute } from "next"
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Arab Pro Academy — Spoken Arabic in Riyadh",
+    name: "Arab Pro Academy — Spoken Arabic",
     short_name: "Arab Pro",
     description:
-      "Spoken Arabic classes in Riyadh and live online for non-native speakers, Indian expats, and GCC professionals.",
+      "In-person and live online spoken Arabic classes for non-native speakers.",
     start_url: "/",
     display: "standalone",
     background_color: "#0d1b2a",

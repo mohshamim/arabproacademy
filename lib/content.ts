@@ -60,13 +60,13 @@ export const ONLINE_INCLUDES = [
 
 export const STATS = [
   { value: "3 Months", label: "To Fluency" },
-  { value: "Riyadh", label: "Based in KSA" },
+  { value: "In person", label: "Class Format" },
 ] as const
 
 export const WHY_ITEMS = [
   {
-    title: "Boost Your Career in the Gulf",
-    desc: "Arabic fluency is the single biggest career differentiator for professionals in Saudi Arabia, UAE, Qatar, and Kuwait.",
+    title: "Boost Your Career",
+    desc: "Arabic fluency helps professionals communicate with clients and colleagues and pursue new roles.",
     icon: "briefcase",
   },
   {
@@ -75,13 +75,13 @@ export const WHY_ITEMS = [
     icon: "globe",
   },
   {
-    title: "Accelerate in Saudi Vision 2030",
-    desc: "Saudi Arabia's Vision 2030 is creating thousands of new opportunities. Arabic speakers get first access.",
+    title: "Expand Your Career Options",
+    desc: "Spoken Arabic helps you communicate with customers and work with more teams.",
     icon: "rocket",
   },
   {
     title: "Build Genuine Relationships",
-    desc: "Speaking the local language earns deep respect and trust from Saudi and Gulf colleagues, clients, and neighbors.",
+    desc: "Speaking Arabic helps you build trust with colleagues, clients, and neighbors.",
     icon: "heart",
   },
   {
@@ -123,8 +123,8 @@ export const COURSE_FEATURES = [
     icon: "map",
   },
   {
-    title: "Riyadh-Based Institute",
-    desc: "Learn in-person at our Riyadh center or join live online — your choice, same quality.",
+    title: "In-person and Live Online Classes",
+    desc: "Learn in person at our center or join live online with the same teachers.",
     icon: "building",
   },
 ] as const
@@ -195,12 +195,12 @@ export const AUDIENCES = [
   },
   {
     title: "Students & Scholars",
-    desc: "University students and researchers preparing for careers or further studies in the Gulf region.",
+    desc: "University students and researchers preparing for careers or further studies.",
     icon: "graduation",
   },
   {
     title: "New Expats",
-    desc: "Indian, Filipino, and other non-Arab expats just arrived in Riyadh or the GCC — start speaking from week one.",
+    desc: "New arrivals who want to start speaking Arabic from week one.",
     icon: "plane",
   },
   {
@@ -215,7 +215,7 @@ export const AUDIENCES = [
   },
   {
     title: "Job Seekers",
-    desc: "Boost your CV with certified spoken Arabic — stand out for roles in Saudi Arabia, the UAE, Qatar, and Kuwait.",
+    desc: "Strengthen your CV with a spoken Arabic certificate.",
     icon: "search",
   },
 ] as const
@@ -223,7 +223,7 @@ export const AUDIENCES = [
 export const TESTIMONIALS = [
   {
     name: "Rajesh Kumar",
-    role: "Project Manager, Riyadh",
+    role: "Project Manager",
     initial: "R",
     text: "I was skeptical about learning Arabic in 3 months, but the spoken-first method really works. I now lead client meetings in Arabic confidently. The 3-month package was worth every riyal.",
   },
@@ -231,11 +231,11 @@ export const TESTIMONIALS = [
     name: "Sarah Mitchell",
     role: "Healthcare Professional",
     initial: "S",
-    text: "As a nurse in Riyadh, speaking Arabic changed everything. Patients trust me instantly now. The teachers are patient and the small batches gave me real speaking time.",
+    text: "As a nurse, speaking Arabic changed everything. Patients trust me instantly now. The teachers are patient and the small batches gave me real speaking time.",
   },
   {
     name: "Ahmed Diallo",
-    role: "Business Owner, Jeddah",
+    role: "Business Owner",
     initial: "A",
     text: "I run a trading company and needed Arabic for negotiations. After the program, I closed deals I would have lost before. The real-life scenario training is unmatched.",
   },
@@ -243,7 +243,7 @@ export const TESTIMONIALS = [
     name: "Priya Sharma",
     role: "Teacher & Expat",
     initial: "P",
-    text: "Moving to Saudi was daunting until I joined Arab Pro Academy. Within weeks I was handling daily life in Arabic — markets, taxis, schools. Highly recommend to every expat.",
+    text: "Moving was daunting until I joined Arab Pro Academy. Within weeks I was handling daily life in Arabic — markets, taxis, schools. Highly recommend to every expat.",
   },
   {
     name: "James Okoro",
@@ -266,7 +266,7 @@ export const FAQS = [
   },
   {
     q: "Is this Modern Standard Arabic or a spoken dialect?",
-    a: "We focus on spoken Arabic — the everyday conversational Arabic used in Saudi Arabia and the Gulf. This is the Arabic you need for real life, work, and social situations.",
+    a: "We focus on everyday spoken Arabic for work, daily life, and social situations.",
   },
   {
     q: "What if I miss a class?",
@@ -274,7 +274,7 @@ export const FAQS = [
   },
   {
     q: "Are classes in-person or online?",
-    a: "Both. We are based in Riyadh and offer in-person classes at our center. You can also join live online sessions with the same teachers and curriculum.",
+    a: "Both. We offer in-person classes at our center and live online sessions with the same teachers and curriculum.",
   },
   {
     q: 'What does the "guaranteed fluency" mean?',
@@ -289,23 +289,23 @@ export const FAQS = [
     a: "Fluency needs the full 3-month path. Paying month by month costs more over the same period. Enquire on WhatsApp and we will share current fees for both options.",
   },
   {
-    q: "Is this course for non-native speakers and Indian expats?",
-    a: "Yes. Arab Pro Academy is built for people who did not grow up speaking Arabic — including Indian professionals, nurses, engineers, teachers, and families living in Riyadh or elsewhere in the GCC. We teach conversation first, in English-friendly classes.",
+    q: "Is this course for non-native speakers?",
+    a: "Yes. Arab Pro Academy is built for people who did not grow up speaking Arabic, including nurses, engineers, teachers, and families. We teach conversational Arabic with support in English.",
   },
   {
-    q: "Can I join online from the UAE, Qatar, Kuwait, or India?",
-    a: "Yes. In-person batches meet in Riyadh. The same teachers run live online classes for learners across Saudi Arabia, the GCC, and India. Enrollment is on WhatsApp — no long checkout.",
+    q: "Are live online classes available?",
+    a: "Yes. The same teachers lead in-person and live online classes. You can enroll on WhatsApp.",
   },
   {
     q: "Is this a crash course or a long academic program?",
-    a: "A crash course. You attend 3 days a week for 3 months. The goal is everyday conversation in Riyadh — not a two-year diploma or university fus'ha.",
+    a: "A crash course. You attend 3 days a week for 3 months with a focus on everyday conversation.",
   },
   {
     q: "How fast can a complete beginner start speaking?",
     a: "Most beginners use greetings and shopping phrases in the first weeks. A short everyday conversation is the 3-month target if you attend and practise on WhatsApp.",
   },
   {
-    q: "Can I join a crash course online from Jeddah or Dammam?",
-    a: "Yes. In-person intensive batches are in Riyadh. Live online uses the same teachers for Jeddah, Dammam, and the rest of Saudi — plus UAE, Qatar, Kuwait, and India.",
+    q: "Can I take the crash course online?",
+    a: "Yes. The same teachers lead the intensive course in person and live online.",
   },
 ] as const

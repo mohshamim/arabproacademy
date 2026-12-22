@@ -46,7 +46,7 @@ export default async function AdminBatchesPage() {
         <form action={upsertBatch} className="space-y-3 rounded-2xl border border-[#e5e7eb] bg-white p-5">
           <h2 className="text-sm font-semibold">New batch</h2>
           <div className="grid gap-3 sm:grid-cols-2">
-            <input name="name" required placeholder="Riyadh evening — Sep 2026" className={adminInputClass} />
+            <input name="name" required placeholder="Evening group — Sep 2026" className={adminInputClass} />
             <select name="courseId" required className={adminInputClass}>
               {courses.map((c) => (
                 <option key={c.id} value={c.id}>

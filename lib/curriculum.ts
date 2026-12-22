@@ -34,7 +34,7 @@ export const IN_PERSON_WEEKS: WeekSeed[] = [
   },
   {
     weekNumber: 4,
-    title: "Getting around Riyadh",
+    title: "Getting around town",
     outcomes: "Ask for directions, understand left/right/straight, name common places.",
     vocabulary: "left\nright\nstraight\nnear\nmosque\nmarket\nhospital",
     activity: "Map role-play: get from the academy to a supermarket.",
@@ -127,7 +127,7 @@ export const ONLINE_BEGINNER_WEEKS: WeekSeed[] = [
     weekNumber: 3,
     title: "Introductions and countries",
     outcomes: "Say where you live and work in one sentence.",
-    vocabulary: "I live in\nI work in\nRiyadh\nIndia\nPakistan\nPhilippines",
+    vocabulary: "I live in\nI work in\nthis neighborhood\nnearby\ndowntown",
     activity: "Speed intros: 20 seconds each on camera.",
     homework: "Voice note: I live in … I work in …",
   },

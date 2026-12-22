@@ -69,7 +69,7 @@ export function Navbar({
         <a href={localizedPath("/", locale)} className="group flex min-w-0 items-center gap-2 sm:gap-3">
           <Image
             src={LOGO_SRC}
-            alt="Arab Pro Academy — spoken Arabic classes in Riyadh for expats"
+            alt="Arab Pro Academy — spoken Arabic classes for expats"
             width={56}
             height={56}
             className="h-11 w-11 shrink-0 rounded-full object-contain sm:h-14 sm:w-14"
@@ -85,7 +85,7 @@ export function Navbar({
               {t.brand}
             </span>
             <span className="hidden text-xs tracking-widest text-gold uppercase sm:block">
-              {t.city}
+              {t.brandTagline}
             </span>
           </div>
         </a>
